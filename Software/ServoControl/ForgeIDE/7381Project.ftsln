@@ -1,0 +1,29 @@
+# FortiorTech IDE Solution File, Format Version 1.0.0
+# Warning: do not edit or delete this solution file!
+
+# ////////////////////////////////////////////////////
+# Begin Solution
+<Solution>
+	IDEVersion : v1.0.1.251104
+	NAME : 7381Project
+	GUID : {C1C09C70-1FCA-4FC4-8C12-C1514C4452FB}
+	STARTUP : {455C1DD1-758B-4AFB-BA39-001F154B9DF9}
+	ACTIVECONFIGURATION : Debug
+</Solution>
+# End Solution
+
+# ////////////////////////////////////////////////////
+# Begin Project
+<Projects>
+	COUNT : 1
+	<Project1>
+		NAME : 7381Project
+		GUID : {455C1DD1-758B-4AFB-BA39-001F154B9DF9}
+		CLSID : {6A43467F-EE90-4326-8743-4E894C88384A}
+		PATH : .\7381Project.ftproj
+		Dependencies : 
+	</Project1>
+</Projects>
+
+# End Project
+# ////////////////////////////////////////////////////

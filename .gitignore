@@ -1,0 +1,5 @@
+# ForgeIDE 编译产物
+Software/ServoControl/ForgeIDE/Obj/
+Software/ServoControl/ForgeIDE/Debug/
+*.o
+*.o.lst

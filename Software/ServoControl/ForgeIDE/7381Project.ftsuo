@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="ISO-8859-2"?>
+<UserOptions>
+	<RealWatchItems>
+		ItemList=""
+		FmtList=""
+		NoRefreshList=""
+	</RealWatchItems>
+	<OpenState>
+		<OpenFiles>
+			Path="..\\User\\03_Source\\FocControlFunction.c"
+			Path="..\\User\\03_Source\\00MotorControl.c"
+			State="325,9142,9142"
+		</OpenFiles>
+		<OpenFolders>
+			<{455C1DD1-758B-4AFB-BA39-001F154B9DF9}>
+				Expanded="TRUE"
+			</{455C1DD1-758B-4AFB-BA39-001F154B9DF9}>
+		</OpenFolders>
+	</OpenState>
+	IDEVersion="v1.0.2.261113"
+</UserOptions>
